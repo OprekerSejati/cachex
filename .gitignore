@@ -1,0 +1,14 @@
+# .gitignore
+results.txt
+*.test
+*.out
+.DS_Store
+/vendor/
+benchmark/results.txt
+project_docs/
+
+
+# Go binaries & tests
+*.test
+*.out
+/vendor/
